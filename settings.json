@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "HeartRaidSMP.aternos.me",
+    "port": 16093,
     "version": "",
     "try-creative": false
   },
